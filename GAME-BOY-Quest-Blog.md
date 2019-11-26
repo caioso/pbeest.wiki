@@ -1,6 +1,6 @@
 # The Quest Begins
 
-### Greetings, this is Caio!
+## Greetings, this is Caio!
 Today I decided to do something a little bit different: I will start writing my development journey in a journal format. I tried out WordPress and other platforms, but they did not stuck to me... I really like the simplicity of Markdown though, so I settled down with this Wikis. Maybe in the future I will move to another platform, but for now, I will continue here. I hope you like it!
 
 ## _GAME BOY Quest_
