@@ -8,5 +8,7 @@ Well, by browsing my code and checking this wiki, you probably have a good idea 
 
 
 ## Objectives
-I'm working on this project for about 4 months now, and I have lots of ideas. I've noticed that most [JRPGs](https://en.wiktionary.org/wiki/JRPG)
+I've noticed that most [JRPGs](https://en.wiktionary.org/wiki/JRPG) are extremely _passive_ on their approach to game design. Most of the times, the player must move from A to B (either in a _corridor-like_ path or in a _bare-bones_ open world) spending their time advancing through the plot or in battles, mostly interacting with text or menus. While this is a totaly viable (and succesful) approach to game design, it is far from ideal:
+
+ 1. 
 
